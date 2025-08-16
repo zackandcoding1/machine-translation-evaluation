@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "source_en": "He kicked the bucket yesterday.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 2,
+    "source_en": "I saw the man with the telescope.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 3,
+    "source_en": "John told Robert that he was wrong.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 4,
+    "source_en": "It's raining cats and dogs.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 5,
+    "source_en": "When she arrived home after a long day, she immediately made a cup of tea.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 6,
+    "source_en": "Time is money.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 7,
+    "source_en": "The poor child ate the cake.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 8,
+    "source_en": "She let the cat out of the bag.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 9,
+    "source_en": "After the chase, he finally caught the ball.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  },
+  {
+    "id": 10,
+    "source_en": "He has a heart of stone.",
+    "reference_pt": "",
+    "candidate_google": "",
+    "candidate_chatgpt": ""
+  }
+]

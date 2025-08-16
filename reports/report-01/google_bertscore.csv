@@ -1,0 +1,11 @@
+id,source_en,reference_pt,candidate_google,candidate_chatgpt,phenomenon,P,R,F1
+1,He kicked the bucket yesterday.,Ele bateu as botas ontem.,Ele morreu ontem.,Ele bateu as botas ontem.,idiom,0.5028,0.3359,0.4168
+2,I saw the man with the telescope.,Eu vi o homem com o telescópio.,Eu vi o homem com o telescópio.,Eu vi o homem com o telescópio.,syntactic_ambiguity,1.0,1.0,1.0
+3,John told Robert that he was wrong.,John disse a Robert que ele estava errado.,John disse a Robert que ele estava errado.,John disse a Robert que ele estava errado.,pronoun_coreference,1.0,1.0,1.0
+4,It's raining cats and dogs.,Está caindo um toró.,Está chovendo muito.,Está chovendo canivetes.,idiom,0.5182,0.4568,0.4877
+5,"When she arrived home after a long day, she immediately made a cup of tea.","Quando ela chegou em casa depois de um longo dia, ela imediatamente fez uma xícara de chá.","Quando ela chegou em casa depois de um longo dia, ela imediatamente preparou uma xícara de chá.","Quando ela chegou em casa depois de um longo dia, imediatamente fez uma xícara de chá.",long_sentence_context,0.9212,0.9667,0.9438
+6,Time is money.,Tempo é dinheiro.,Tempo é dinheiro.,Tempo é dinheiro.,metaphor,1.0,1.0,1.0
+7,The poor child ate the cake.,A pobre criança comeu o bolo.,A pobre criança comeu o bolo.,A pobre criança comeu o bolo.,lexical_ambiguity,1.0,1.0,1.0
+8,She let the cat out of the bag.,Ela deu com a língua nos dentes.,Ela deixou escapar o segredo.,Ela deixou escapar o segredo.,idiom,0.4662,0.4165,0.4418
+9,"After the chase, he finally caught the ball.","Depois da perseguição, ele finalmente pegou a bola.","Depois da perseguição, ele finalmente pegou a bola.","Após a perseguição, ele finalmente pegou a bola.",temporal_order,1.0,1.0,1.0
+10,He has a heart of stone.,Ele tem um coração de pedra.,Ele tem um coração de pedra.,Ele tem um coração de pedra.,metaphor,1.0,1.0,1.0

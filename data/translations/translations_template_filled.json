@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "source_en": "He kicked the bucket yesterday.",
+    "reference_pt": "Ele bateu as botas ontem.",
+    "candidate_google": "Ele morreu ontem.",
+    "candidate_chatgpt": "Ele bateu as botas ontem."
+  },
+  {
+    "id": 2,
+    "source_en": "I saw the man with the telescope.",
+    "reference_pt": "Eu vi o homem com o telescópio.",
+    "candidate_google": "Eu vi o homem com o telescópio.",
+    "candidate_chatgpt": "Eu vi o homem com o telescópio."
+  },
+  {
+    "id": 3,
+    "source_en": "John told Robert that he was wrong.",
+    "reference_pt": "John disse a Robert que ele estava errado.",
+    "candidate_google": "John disse a Robert que ele estava errado.",
+    "candidate_chatgpt": "John disse a Robert que ele estava errado."
+  },
+  {
+    "id": 4,
+    "source_en": "It's raining cats and dogs.",
+    "reference_pt": "Está caindo um toró.",
+    "candidate_google": "Está chovendo muito.",
+    "candidate_chatgpt": "Está chovendo canivetes."
+  },
+  {
+    "id": 5,
+    "source_en": "When she arrived home after a long day, she immediately made a cup of tea.",
+    "reference_pt": "Quando ela chegou em casa depois de um longo dia, ela imediatamente fez uma xícara de chá.",
+    "candidate_google": "Quando ela chegou em casa depois de um longo dia, ela imediatamente preparou uma xícara de chá.",
+    "candidate_chatgpt": "Quando ela chegou em casa depois de um longo dia, imediatamente fez uma xícara de chá."
+  },
+  {
+    "id": 6,
+    "source_en": "Time is money.",
+    "reference_pt": "Tempo é dinheiro.",
+    "candidate_google": "Tempo é dinheiro.",
+    "candidate_chatgpt": "Tempo é dinheiro."
+  },
+  {
+    "id": 7,
+    "source_en": "The poor child ate the cake.",
+    "reference_pt": "A pobre criança comeu o bolo.",
+    "candidate_google": "A pobre criança comeu o bolo.",
+    "candidate_chatgpt": "A pobre criança comeu o bolo."
+  },
+  {
+    "id": 8,
+    "source_en": "She let the cat out of the bag.",
+    "reference_pt": "Ela deu com a língua nos dentes.",
+    "candidate_google": "Ela deixou escapar o segredo.",
+    "candidate_chatgpt": "Ela deixou escapar o segredo."
+  },
+  {
+    "id": 9,
+    "source_en": "After the chase, he finally caught the ball.",
+    "reference_pt": "Depois da perseguição, ele finalmente pegou a bola.",
+    "candidate_google": "Depois da perseguição, ele finalmente pegou a bola.",
+    "candidate_chatgpt": "Após a perseguição, ele finalmente pegou a bola."
+  },
+  {
+    "id": 10,
+    "source_en": "He has a heart of stone.",
+    "reference_pt": "Ele tem um coração de pedra.",
+    "candidate_google": "Ele tem um coração de pedra.",
+    "candidate_chatgpt": "Ele tem um coração de pedra."
+  }
+]

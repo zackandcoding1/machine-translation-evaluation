@@ -1,0 +1,8 @@
+phenomenon,google_meanF1,chatgpt_meanF1
+idiom,0.4488,0.6386
+lexical_ambiguity,1.0,1.0
+long_sentence_context,0.9438,0.9707
+metaphor,1.0,1.0
+pronoun_coreference,1.0,1.0
+syntactic_ambiguity,1.0,1.0
+temporal_order,1.0,0.974
